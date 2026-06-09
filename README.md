@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # ⚡ ViTMART  
@@ -171,3 +172,6 @@ Important: Don't forget to deploy the custom Firestore security rules from fires
 | :--------------------- | :--------------------------------------------------------------------------------------------------------------- |
 | **License**            | This project is licensed under the **MIT License**.                                                              |
 | **GitHub Topics**      | `react` `marketplace` `firebase` `javascript` `tailwindcss` `ecommerce` `web-development` `vit-bhopal`           |
+=======
+# VITMART
+>>>>>>> e35148866df952ba5f1757c3441372c8b33571ad
